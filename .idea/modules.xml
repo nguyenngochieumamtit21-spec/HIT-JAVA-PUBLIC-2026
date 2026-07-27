@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/HIT-JAVA-PUBLIC-2026.iml" filepath="$PROJECT_DIR$/HIT-JAVA-PUBLIC-2026.iml" />
       <module fileurl="file://$PROJECT_DIR$/btvn_buoi2/btvn_buoi2.iml" filepath="$PROJECT_DIR$/btvn_buoi2/btvn_buoi2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/btvn_buoi3/btvn_buoi3.iml" filepath="$PROJECT_DIR$/btvn_buoi3/btvn_buoi3.iml" />
     </modules>
   </component>
 </project>
